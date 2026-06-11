@@ -5,10 +5,10 @@ import os
 
 # Configuration
 SCRIPT_PATH = "/home/gemini/melk-light-controller/skill/scripts/control_light.sh"
-# 338nm -> Deep UV-Violet approximation
-COLOR_START = (106, 13, 255) # 0x6a 0x0d 0xff
-# 468nm -> Blue
-COLOR_END = (0, 0, 255)     # 0x00 0x00 0xff
+# 320nm -> Deeper UV-Violet approximation
+COLOR_START = (140, 0, 255) # 0x8c 0x00 0xff
+# 512nm -> Cyan-Green
+COLOR_END = (0, 255, 127)   # 0x00 0xff 0x7f
 
 def set_color(r, g, b):
     # Convert to hex strings
